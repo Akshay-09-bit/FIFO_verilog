@@ -12,8 +12,8 @@ module fifo_buffer (
 
 reg [7:0] data [7:0];  // Main memory of fifo(8 depth of 1 byte each) 
 reg [3:0] wptr,rptr;  // 4-bit pointers for an 8-depth FIFO
-reg [3:0] sync1_rd,sync2_rd; // 2-FF-synchronizers for read
-reg [3:0] sync1_wr,sync2_wr; // 2-FF-synchronizers for write
+(* keep = "true" *) reg [3:0] sync1_rd,sync2_rd; // 2-FF-synchronizers for read (keep="true", avoids yosys to optimize away)
+(* keep = "true" *) reg [3:0] sync1_wr,sync2_wr; // 2-FF-synchronizers for write
 
 //gray code wires
 wire [3:0] rptrgray,wptrgray; 
