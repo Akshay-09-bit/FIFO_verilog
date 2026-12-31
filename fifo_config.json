@@ -2,7 +2,7 @@
     "DESIGN_NAME": "fifo_buffer",
     "VERILOG_FILES": "dir::fifo.v",
     "CLOCK_PERIOD": 10.0,
-    "CLOCK_PORT": "clk",
+    "CLOCK_PORT": ["wr_clk", "rd_clk"],
     "FP_SIZING": "relative",
     "FP_CORE_UTIL": 40
 }
